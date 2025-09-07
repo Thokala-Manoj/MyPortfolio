@@ -1,0 +1,146 @@
+/* Reset and base */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  background: #f0f4f8;
+  color: #333;
+  line-height: 1.6;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Container */
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Header */
+header {
+  background: linear-gradient(135deg, #4a90e2, #50e3c2);
+  padding: 60px 20px 50px;
+  text-align: center;
+  border-radius: 0 0 40px 40px;
+  color: white;
+  box-shadow: 0 8px 25px rgba(80, 227, 194, 0.5);
+}
+
+header h1 {
+  font-weight: 700;
+  font-size: 3rem;
+  margin-bottom: 10px;
+  letter-spacing: 2px;
+}
+
+header p {
+  font-weight: 400;
+  font-size: 1.2rem;
+  letter-spacing: 1.2px;
+}
+
+/* Main content */
+main {
+  flex-grow: 1;
+  padding: 40px 0 80px;
+}
+
+/* Cards */
+.card {
+  background: white;
+  padding: 35px 30px;
+  margin-bottom: 40px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(74, 144, 226, 0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 40px rgba(74, 144, 226, 0.3);
+}
+
+/* Section Titles */
+h2 {
+  font-weight: 700;
+  color: #4a90e2;
+  font-size: 2rem;
+  margin-bottom: 20px;
+  border-bottom: 3px solid #50e3c2;
+  padding-bottom: 6px;
+}
+
+/* Projects */
+.projects article {
+  margin-bottom: 25px;
+}
+
+.projects h3 {
+  color: #50e3c2;
+  font-weight: 600;
+  cursor: default;
+  margin-bottom: 8px;
+  transition: color 0.3s ease;
+}
+
+.projects h3:hover {
+  color: #4a90e2;
+}
+
+/* Lists */
+ul {
+  list-style-type: disc;
+  padding-left: 25px;
+}
+
+ul li {
+  margin-bottom: 12px;
+  font-weight: 500;
+  color: #555;
+  transition: color 0.3s ease;
+}
+
+ul li:hover {
+  color: #4a90e2;
+  cursor: default;
+}
+
+/* Paragraph text */
+p {
+  font-size: 1.1rem;
+  color: #444;
+  line-height: 1.7;
+}
+
+/* Footer */
+footer {
+  background: linear-gradient(135deg, #4a90e2, #50e3c2);
+  color: white;
+  text-align: center;
+  padding: 20px 15px;
+  border-radius: 40px 40px 0 0;
+  box-shadow: 0 -8px 25px rgba(80, 227, 194, 0.5);
+  font-weight: 500;
+  letter-spacing: 1.2px;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  header h1 {
+    font-size: 2.2rem;
+  }
+
+  h2 {
+    font-size: 1.5rem;
+  }
+
+  main {
+    padding: 30px 0 60px;
+  }
+}
